@@ -22,7 +22,7 @@
 
 ## Open source
 
-- [Ruby for Good CASA](https://github.com/rubyforgood/casa/pull/7483) — documented running the spec suite in parallel
+- [Lalabase](https://github.com/lalabase/lalabase) — five PRs merged (Dec 2026): de/en i18n date formats ([#475](https://github.com/lalabase/lalabase/pull/475), [#474](https://github.com/lalabase/lalabase/pull/474), [#476](https://github.com/lalabase/lalabase/pull/476)), persona form width ([#473](https://github.com/lalabase/lalabase/pull/473)), SimpleCov deprecation cleanup ([#478](https://github.com/lalabase/lalabase/pull/478), reported as [#477](https://github.com/lalabase/lalabase/issues/477))
 
 ---
 
